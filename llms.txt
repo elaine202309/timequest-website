@@ -1,0 +1,23 @@
+# TimeQuest
+
+> TimeQuest is an iPhone app for screen time control and focus. Set daily and weekly app limits (App Time Quests), get a gentle pause screen before you open a limited app, run focus sessions that earn XP, complete daily quests, track Today's Screen Time, and share progress with friends by username or QR code.
+
+Tagline: Block distractions. Build focus. Reclaim your time.
+
+## Key facts
+
+- Platform: iPhone (iOS). No Android version.
+- Core loop: set an App Time Quest per app → choose opens per day (e.g. 10) and minutes per visit (e.g. 5 min), active days, recurring and share toggles → when you open a limited app, a pause screen shows your goal, opens today, opens left this week and streak, with "Learn instead" or "Open Instagram".
+- TimeQuest Focus: timed focus session with a block list, countdown, XP progress bar, Take A Break and Give Up.
+- Daily Quest: Yesterday's Review, Tip of the Day, Daily Time Block (3/3 completes the day). XP History logs focus sessions, quests and "Task Like Received" (+2 XP).
+- Today's Screen Time: daily total vs daily goal gauge plus per-app usage bars.
+- Friends: unique username (searchable to add friends), My QR Code screen, Export Poster & Share, shared quests, coins and XP on your profile, friends can like each other's tasks (+2 XP per like).
+- Learn English: read a famous quote on the home screen; swipe left or right to turn the page.
+
+## Pages
+
+- [Home](https://timequest.mxcode.com/): features, how it works, FAQ, App Store download
+- [How to Use](https://timequest.mxcode.com/how-to-use.html): step-by-step guide with screenshots
+- [Support](https://timequest.mxcode.com/support.html): contact support@mxcode.com, FAQ, subscriptions and refunds
+- [Privacy Policy](https://timequest.mxcode.com/privacy.html)
+- [Terms of Use](https://timequest.mxcode.com/terms.html)
