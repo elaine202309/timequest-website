@@ -7,7 +7,7 @@ No framework, no build step for the site itself — plain HTML / CSS / JS.
 
 - GitHub repo: https://github.com/elaine202309/timequest-website (public, main, root)
 - GitHub Pages: https://elaine202309.github.io/timequest-website/ (auto-deploys on push to main)
-- Custom domain  not bound yet — add a `CNAME` file + DNS record, then the canonical/OG URLs already match it.
+- Custom domain `timequest.mxcode.com` not bound yet — add a `CNAME` file + DNS record, then the canonical/OG URLs already match it.
 
 ## Local preview
 
