@@ -82,7 +82,8 @@ button { font-family: inherit; }
   border-bottom: 1px solid rgba(234, 226, 248, .85);
 }
 .nav { display: flex; align-items: center; justify-content: space-between; height: 68px; gap: 18px; }
-.brand { display: inline-flex; align-items: center; gap: 11px; font-weight: 850; font-size: 20px; letter-spacing: -.3px; }
+.brand { display: inline-flex; align-items: center; gap: 11px; font-weight: 850; font-size: 19px; letter-spacing: -.3px; white-space: nowrap; }
+.brand .brand-rest { font-weight: 650; color: var(--muted); }
 .brand img { width: 36px; height: 36px; border-radius: 9px; box-shadow: 0 5px 10px -5px rgba(40, 20, 90, .45); }
 .nav-links { display: flex; align-items: center; gap: 30px; }
 .nav-links a { font-size: 15.5px; font-weight: 650; color: var(--muted); transition: color .15s; }
@@ -379,6 +380,8 @@ h2 { font-size: clamp(29px, 3.4vw, 42px); line-height: 1.12; letter-spacing: -1p
 
 /* ---------- Responsive ---------- */
 @media (max-width: 1020px) {
+  .brand { font-size: 17px; }
+  .nav-links { gap: 20px; }
   .hero-grid { gap: 26px; }
   .bento { grid-template-columns: 1fr 1fr; }
   .bento-card:last-child { grid-column: span 2; }
@@ -422,6 +425,9 @@ h2 { font-size: clamp(29px, 3.4vw, 42px); line-height: 1.12; letter-spacing: -1p
   .section-head { margin-bottom: 34px; }
 }
 @media (max-width: 620px) {
+  .brand { font-size: 15px; gap: 8px; }
+  .brand img { width: 32px; height: 32px; }
+  .nav { gap: 8px; }
   .features, .bento { grid-template-columns: 1fr; }
   .bento-card:last-child { grid-column: auto; }
   .fact-strip { grid-template-columns: 1fr; }
