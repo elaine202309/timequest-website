@@ -1,7 +1,9 @@
-# TimeQuest — App Store Description Localizations
+# TimeQuest — App Store Metadata Localizations
 
-English master: ../app-store-listing.md (Description section)
+English master: ../app-store-listing.md
 App Store URL: https://apps.apple.com/us/app/timequest-screen-time-control/id6848152499
+
+Each file contains **Promotional Text** (≤170), **Keywords** (≤100) and **Description** (≤4000) for one store locale.
 
 | Locale | File |
 |---|---|
@@ -18,6 +20,6 @@ App Store URL: https://apps.apple.com/us/app/timequest-screen-time-control/id684
 | Русский ru | ru.md |
 
 Notes:
-- In-app UI labels (APP TIME QUESTS, TimeQuest Focus, Learn instead, Take A Break, Give Up, Block List, Yesterday's Review, Tip of the Day, Daily Time Block, XP History, Task Like Received, My QR Code, Today's Screen Time, Learn English, Days Active, Recurring Task, Share with Friends) are kept in English to match the app UI; each section heading has a localized gloss in parentheses where helpful.
-- Privacy and Terms links are kept unchanged.
-- Update the English master first, then sync translations.
+- In-app UI labels (APP TIME QUESTS, TimeQuest Focus, Learn instead, Take A Break, Give Up, Block List, Yesterday's Review, Tip of the Day, Daily Time Block, XP History, Task Like Received, My QR Code, Today's Screen Time, Learn English, Days Active, Recurring Task, Share with Friends) are kept in English to match the app UI; section headings carry a localized gloss where helpful.
+- Privacy and Terms link labels are translated per locale; URLs unchanged.
+- Update the English master first, then sync translations. Keep all files LF line endings (character limits are counted in characters).

@@ -1,4 +1,14 @@
-# TimeQuest — App Store Description (ja)
+# TimeQuest — App Store Metadata (ja)
+
+## Promotional Text (170)
+
+アプリを開く回数と時間で制限。開く前にひと休み。タイマーで集中して XP を獲得。デイリークエスト、連続記録、スクリーンタイムレポート——友だちと一緒に続けよう。
+
+## Keywords (100)
+
+スクリーンタイム,アプリ制限,アプリブロック,集中,スマホ依存,時間管理,勉強,自律,習慣,タイマー,タスク,脱スマホ,デジタルデトックス,生産性,スクリーンタイム制限
+
+## Description (4000)
 
 気を散らすものをブロック。集中力を育み、自分の時間を取り戻そう。
 
@@ -63,5 +73,5 @@ WHY TIMEQUEST（TimeQuest が選ばれる理由）
 
 最初の App Time Quest は1分以内に設定できます——アプリを1つ選び、1日に開ける回数を決めれば、あとは TimeQuest が開く前にひとつ質問してくれます。
 
-Privacy: https://timequest.mxcode.com/privacy.html
-Terms and Conditions: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+プライバシーポリシー：https://timequest.mxcode.com/privacy.html
+利用規約：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/

@@ -1,4 +1,14 @@
-# TimeQuest — App Store Description (es)
+# TimeQuest — App Store Metadata (es)
+
+## Promotional Text (170)
+
+Limita cada app por aperturas y minutos. Pausa antes de abrir. Concéntrate con un temporizador y gana XP. Misiones, rachas, tiempo de pantalla — y amigos que te animan.
+
+## Keywords (100)
+
+tiempo de pantalla,límite de apps,bloquear apps,concentración,temporizador,hábito,detox,racha
+
+## Description (4000)
 
 Bloquea las distracciones. Construye enfoque. Recupera tu tiempo.
 
@@ -63,5 +73,5 @@ WHY TIMEQUEST
 
 Configura tu primera App Time Quest en menos de un minuto — elige una app, decide cuántas aperturas al día tienes y deja que TimeQuest te haga una pregunta antes de abrirla.
 
-Privacy: https://timequest.mxcode.com/privacy.html
-Terms and Conditions: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Privacidad: https://timequest.mxcode.com/privacy.html
+Términos y condiciones: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/

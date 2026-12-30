@@ -1,4 +1,14 @@
-# TimeQuest — App Store Description (zh-Hant)
+# TimeQuest — App Store Metadata (zh-Hant)
+
+## Promotional Text (170)
+
+依開啟次數和時長限制任何應用程式。開啟前先暫停一下。用專注計時賺取 XP。每日任務、連續打卡、螢幕使用時間報告——還有好友陪你一起堅持。
+
+## Keywords (100)
+
+螢幕使用時間,應用程式限制,應用鎖,專注,自律,時間管理,防沉迷,戒手機,習慣養成,效率,打卡,計時器,螢幕時間,手機成癮,學習專注
+
+## Description (4000)
 
 封鎖干擾，建立專注，奪回你的時間。
 
@@ -63,5 +73,5 @@ WHY TIMEQUEST（為什麼選擇 TimeQuest）
 
 一分鐘內設定你的第一個 App Time Quest——挑一個應用程式，決定每天能開啟幾次，然後讓 TimeQuest 在你開啟它之前先問你一個問題。
 
-Privacy: https://timequest.mxcode.com/privacy.html
-Terms and Conditions: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+隱私權政策：https://timequest.mxcode.com/privacy.html
+條款與條件：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
