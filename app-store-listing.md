@@ -36,7 +36,7 @@ For every app you want to use less, you decide the rules:
 • Days Active — choose which days of the week the quest applies to
 • Recurring Task — keep the quest running; non-recurring quests are settled and removed after one week
 • Weekly opens left — see how many opens you have left this week at a glance
-• Share with Friends — let friends see the quest, your coins and XP on your profile
+• Share with Friends — let friends see the quest, your XP on your profile
 
 A PAUSE BEFORE YOU OPEN
 When you tap an app that has a Time Quest, TimeQuest steps in with a dark, calm pause screen:
@@ -73,7 +73,7 @@ Progress is more fun together:
 • Your username is unique — friends can search it to add you
 • Or let them scan your QR code on the My QR Code screen
 • Export a poster and share it directly
-• Friends can view the quests, coins and XP you choose to share
+• Friends can view the quests and XP you choose to share
 • Friends can like each other's tasks — every like you receive adds +2 XP
 
 LEARN INSTEAD
@@ -81,15 +81,15 @@ The Learn English card on your home screen invites you to read a famous quote an
 
 WHY TIMEQUEST
 • Gentle by design — a pause and a reminder, not a hard block
-• Turns self-control into a game you can win: XP, coins, quests and streaks
+• Turns self-control into a game you can win: XP, quests and streaks
 • Clear daily feedback with Today's Screen Time and XP History
 • Friends and likes to keep you motivated
 • No ads
-• Made for iPhone
 
 Set your first App Time Quest in under a minute — pick one app, decide how many opens a day you get, and let TimeQuest ask you one question before you open it.
 
-Block distractions. Build focus. Reclaim your time.
+Privacy: https://timequest.mxcode.com/privacy.html
+Terms and Conditions: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 
 ---
 
