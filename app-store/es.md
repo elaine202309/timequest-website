@@ -2,7 +2,7 @@
 
 ## Promotional Text (170)
 
-Limita cada app por aperturas y minutos. Pausa antes de abrir. Concéntrate con un temporizador y gana XP. Misiones, rachas, tiempo de pantalla — y amigos que te animan.
+Menos scroll, más tiempo para lo que importa: límites suaves para tus apps, una pausa antes de abrir, enfoque que da XP y amigos que te animan.
 
 ## Keywords (100)
 

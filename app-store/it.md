@@ -2,7 +2,7 @@
 
 ## Promotional Text (170)
 
-Limita ogni app per aperture e minuti. Pausa prima di aprire. Concentrati con un timer e guadagna XP. Missioni, serie, report utilizzo — e amici al tuo fianco.
+Meno scroll, più tempo per ciò che conta: limiti gentili per le app, una pausa prima di aprire, focus che dà XP e amici che ti sostengono.
 
 ## Keywords (100)
 

@@ -2,7 +2,7 @@
 
 ## Promotional Text (170)
 
-Begrenze jede App per Öffnungen und Minuten. Pause vor dem Öffnen. Fokussiere mit Timer und verdiene XP. Tagesquests, Serien, Bildschirmzeit — und Freunde für Motivation.
+Weniger Scrollen, mehr Zeit für das, was zählt: sanfte App-Limits, eine Pause vor dem Öffnen, Fokus, der XP bringt, und Freunde, die dich motivieren.
 
 ## Keywords (100)
 

@@ -2,7 +2,7 @@
 
 ## Promotional Text (170)
 
-Limitez chaque app par ouvertures et minutes. Pause avant d'ouvrir. Concentrez-vous avec un minuteur et gagnez des XP. Quêtes, séries, écran — et des amis pour tenir.
+Moins de scroll, plus de temps pour ce qui compte : des limites d'apps en douceur, une pause avant d'ouvrir, du focus qui rapporte des XP et des amis pour tenir.
 
 ## Keywords (100)
 

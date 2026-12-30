@@ -2,7 +2,7 @@
 
 ## Promotional Text (170)
 
-Limite cada app por aberturas e minutos. Pausa antes de abrir. Foque com um timer e ganhe XP. Missões, sequências, relatórios de tempo de tela — e amigos para te animar.
+Menos rolagem, mais tempo para o que importa: limites gentis nos apps, uma pausa antes de abrir, foco que rende XP e amigos para te animar.
 
 ## Keywords (100)
 
